@@ -1,0 +1,5 @@
+mongodb+srv://premkonka134_db_user:<db_password>@cluster0.jd5tqwz.mongodb.net/?appName=Cluster0
+
+
+DB_PASS = gkbG82tb8buk4WGy
+DB = mongodb+srv://derekemmanuel99:gkbG82tb8buk4WGy@cluster0.6uzogro.mongodb.net/auth?retryWrites=true&w=majority&appName=Cluster0
